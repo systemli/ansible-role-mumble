@@ -6,8 +6,3 @@
   ansible.builtin.import_tasks: mumble-web.yml
   when: mumble_web
   tags: mumble-web
-
-- name: Import goss tasks
-  ansible.builtin.import_tasks: goss.yml
-  tags:
-    - goss
